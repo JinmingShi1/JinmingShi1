@@ -1,21 +1,26 @@
 # Hi, I'm Jinming (Jimmy) Shi 👋
 
-**AI & Automation Engineer** — I build LLM-powered systems that run unattended in production, and stay running.
+**Full-stack Software Developer** in Ottawa, Canada — 5+ years building enterprise web applications, with AI tools woven into how I ship every day.
 
-🔗 **Portfolio: [jinmingshi1.github.io](https://jinmingshi1.github.io)** · 📫 [lkwinderman@gmail.com](mailto:lkwinderman@gmail.com)
+🔗 **Portfolio: [jinmingshi1.github.io](https://jinmingshi1.github.io)** · 💼 [LinkedIn](https://www.linkedin.com/in/jimshi1/) · 📫 [jshi076382@gmail.com](mailto:jshi076382@gmail.com)
 
-## What I build
+## What I do
 
-- 🤖 **Multi-agent LLM research system** — two domain agents (tech & finance) on a self-managed ARM cloud VM: RSS aggregation → live market/macro data → LLM deep-research with source-citation constraints → structured reports to Discord + Notion. Running 2×/day, unattended, for months.
-- 📈 **[Automated daily stock analysis](https://github.com/JinmingShi1/daily_stock_analysis)** — zero-infrastructure quant pipeline on GitHub Actions with LLM commentary; hardened the delivery layer (rate-limit backoff, report batching: 65 messages → 1).
-- 🔗 **Self-hosted n8n workflows** — including a daily French-learning assistant: podcast audio → transcript scrape → LLM study guide, delivered in-app.
-- 🎬 **Bilingual subtitles Chrome extension (MV3)** — fetch/XHR interception, multi-format subtitle parsing (VTT/TTML), batched LLM translation, timeline-synced overlay.
-- 📊 **Quantitative backtesting engine** — Python framework with clean layering: data/cache → strategy → execution → equity curves.
+- **Back-end**: Java (Spring Boot, Spring MVC, JPA/Hibernate), Node.js/Express, Python — REST & GraphQL APIs, event-driven microservices with Kafka
+- **Front-end**: React, Vue
+- **Cloud & DevOps**: Docker, Kubernetes, GitHub Actions, Jenkins, Linux/Bash
+- **Testing**: Playwright (TypeScript), Selenium, JUnit, pytest — automation wired into CI/CD
+- **AI-assisted development**: Claude Code, GitHub Copilot, Cline — for coding, testing, and debugging
 
-## How I work
+## Experience
 
-- **Production-first**: retries with backoff, idempotent publishing, deduplication, secrets hygiene — built for nobody watching.
-- **LLMs beyond the API call**: context assembly, multi-source fusion, cost & rate-limit management, hallucination guardrails.
-- **Cost as a constraint**: free-tier compute + open-source tooling + efficient LLM usage ≈ near-zero-cost production pipelines.
+- **FileCloud** — QE Engineer Co-op (2025–present): E2E & API test automation in Playwright/Selenium, integrated into Jenkins & GitHub Actions
+- **Life Sense Info Tech** — Software Developer (2019–2021): full-stack CMS & analytics dashboards (Vue + Node.js/Java)
+- **Tencent** — Software Developer (2018–2019): real-time log analytics on Kafka; cut API response time 30% migrating REST to GraphQL
 
-`Python` `JavaScript` `LLM APIs` `Docker` `Linux/ARM` `GitHub Actions` `n8n` `cron` `REST APIs`
+## Education
+
+- **Algonquin College** — Diploma, Computer Programming (2024–2026)
+- **Stevens Institute of Technology** — M.S., Software Engineering (2021–2022)
+
+`Java` `Python` `JavaScript` `TypeScript` `SQL` `Spring Boot` `Node.js` `React` `Vue` `Kafka` `Docker` `Kubernetes` `Playwright` `MySQL` `MongoDB`
